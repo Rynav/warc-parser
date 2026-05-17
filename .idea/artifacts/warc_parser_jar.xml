@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="warc-parser:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/warc_parser_jar</output-path>
+    <root id="archive" name="warc-parser.jar">
+      <element id="module-output" name="warc-parser" />
+    </root>
+  </artifact>
+</component>
